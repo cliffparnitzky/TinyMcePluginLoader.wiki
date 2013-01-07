@@ -2,4 +2,4 @@ Welcome to the TinyMcePluginLoader wiki!
 
 ## Pages
 
-* [Creating a new plugin](Creating-a-new-plugin)
+* [Creating a new plugin](wiki/Creating-a-new-plugin)
