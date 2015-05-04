@@ -20,7 +20,8 @@
 **=>** implement HOOK: _editTinyMcePluginLoaderConfig_
 
 add to _TinyMceMyPlugin/config/config.php_:
-`$GLOBALS['TL_HOOKS']['editTinyMcePluginLoaderConfig'][] = array('TinyMceMyPluginClass', 'myEditTinyMcePluginLoaderConfig');`
+
+    $GLOBALS['TL_HOOKS']['editTinyMcePluginLoaderConfig'][] = array('TinyMceMyPluginClass', 'myEditTinyMcePluginLoaderConfig');
 
 add to _TinyMceMyPlugin/TinyMceMyPluginClass.php_:
 
