@@ -10,7 +10,7 @@
 
 `$GLOBALS['TINY_PLUGINS'][] = 'myplugin';`
 
-`$GLOBALS['TINY_BUTTONS_1'][] = 'separator,myplugin';`
+`$GLOBALS['TINY_BUTTONS_1'][] = 'myplugin | ';`
 
 (`$GLOBALS['TINY_BUTTONS_2']` or `$GLOBALS['TINY_BUTTONS_3']` could also be used)
 (buttons will always be added to the end of a button bar)
