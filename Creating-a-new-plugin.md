@@ -1,12 +1,12 @@
 ## Adding a simple plugin
 
-**=>** add to _TinyMceMyPlugin/config/config.php_:
+Add the following code to _TinyMceMyPlugin/config/config.php_:
 
 `$GLOBALS['TINY_PLUGINS'][] = 'myplugin';`
 
 ## Adding a plugin with a button
 
-**=>** add to _TinyMceMyPlugin/config/config.php_:
+Add the following code to _TinyMceMyPlugin/config/config.php_:
 
 `$GLOBALS['TINY_PLUGINS'][] = 'myplugin';`
 
@@ -17,13 +17,13 @@
 
 ## Adding a plugin with complex config
 
-**=>** implement HOOK: _editTinyMcePluginLoaderConfig_
+Implement HOOK: _editTinyMcePluginLoaderConfig_
 
-add to _TinyMceMyPlugin/config/config.php_:
+Add the following code to _TinyMceMyPlugin/config/config.php_:
 
     $GLOBALS['TL_HOOKS']['editTinyMcePluginLoaderConfig'][] = array('TinyMceMyPluginClass', 'myEditTinyMcePluginLoaderConfig');
 
-add to _TinyMceMyPlugin/TinyMceMyPluginClass.php_:
+Add the following code to _TinyMceMyPlugin/TinyMceMyPluginClass.php_:
 
 	public function myEditTinyMcePluginLoaderConfig ($arrTinyConfig) {
 		// edit the config here
