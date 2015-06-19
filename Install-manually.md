@@ -1,6 +1,6 @@
 ## Basic information
 
-If you want to install a plugin manually, even if the installation via composer is the only recommended way, you have to copy all folders from the plugin repository to yout Contao root.
+If you want to install a plugin manually, even if the installation via composer is the only recommended way, you have to copy all folders from the plugin repository to your Contao root.
 
 Never forget the assets folder:
 
